@@ -1,0 +1,10 @@
+[package]
+name = "hearing-game"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actually_beep = "0.1"
+clearscreen = "5.0.1"
+ctrlc = "3.5.4"
+rand = "0.10.5"
