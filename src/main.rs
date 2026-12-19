@@ -54,7 +54,6 @@ fn main() -> io::Result<()> {
         clearscreen::clear().expect("failed to clear screen");
         println!("Please seperate using ',' or comma");   
         let sound_num = rng.random_range(1..=4);
-        println!("{}", sound_num);
         rem.push(sound_num);
         for v in &rem {
             sound(*v);
